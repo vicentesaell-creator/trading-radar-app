@@ -1,29 +1,11 @@
 [
     {
-        "ticker": "F",
-        "precio_actual": 11.47,
-        "vol_rel": 1.81,
-        "recomendacion": "BUY",
-        "target_price": 14.96,
-        "rango_entrada": "$11.36 - $11.58",
-        "rango_salida": "$11.13"
-    },
-    {
         "ticker": "CHPT",
-        "precio_actual": 8.86,
-        "vol_rel": 1.52,
+        "precio_actual": 9.68,
+        "vol_rel": 7.22,
         "recomendacion": "NONE",
         "target_price": 7.5,
-        "rango_entrada": "$8.77 - $8.95",
-        "rango_salida": "$8.59"
-    },
-    {
-        "ticker": "PINS",
-        "precio_actual": 21.42,
-        "vol_rel": 1.53,
-        "recomendacion": "BUY",
-        "target_price": 25.03,
-        "rango_entrada": "$21.21 - $21.63",
-        "rango_salida": "$20.78"
+        "rango_entrada": "$9.58 - $9.78",
+        "rango_salida": "$9.39"
     }
 ]
