@@ -1,38 +1,29 @@
 [
     {
-        "ticker": "SOFI",
-        "precio_actual": 12.65,
-        "vol_rel": 1.21,
-        "recomendacion": "HOLD",
-        "target_price": 20.56,
-        "rango_entrada": "$12.52 - $12.78",
-        "rango_salida": "$12.27"
+        "ticker": "AAL",
+        "precio_actual": 12.92,
+        "vol_rel": 1.42,
+        "recomendacion": "BUY",
+        "target_price": 15.61,
+        "rango_entrada": "$12.79 - $13.05",
+        "rango_salida": "$12.53"
     },
     {
         "ticker": "VALE",
-        "precio_actual": 9.94,
-        "vol_rel": 1.33,
+        "precio_actual": 10.08,
+        "vol_rel": 2.16,
         "recomendacion": "BUY",
-        "target_price": 13.94,
-        "rango_entrada": "$9.84 - $10.04",
-        "rango_salida": "$9.64"
+        "target_price": 13.83,
+        "rango_entrada": "$9.98 - $10.18",
+        "rango_salida": "$9.78"
     },
     {
-        "ticker": "XPEV",
-        "precio_actual": 8.54,
-        "vol_rel": 1.61,
+        "ticker": "PBR",
+        "precio_actual": 15.56,
+        "vol_rel": 1.38,
         "recomendacion": "BUY",
-        "target_price": 15.44,
-        "rango_entrada": "$8.45 - $8.63",
-        "rango_salida": "$8.28"
-    },
-    {
-        "ticker": "PINS",
-        "precio_actual": 20.39,
-        "vol_rel": 1.54,
-        "recomendacion": "BUY",
-        "target_price": 24.89,
-        "rango_entrada": "$20.19 - $20.59",
-        "rango_salida": "$19.78"
+        "target_price": 21.09,
+        "rango_entrada": "$15.4 - $15.72",
+        "rango_salida": "$15.09"
     }
 ]
