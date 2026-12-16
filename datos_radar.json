@@ -1,11 +1,1 @@
-[
-    {
-        "ticker": "DKNG",
-        "precio_actual": 16.07,
-        "vol_rel": 1.85,
-        "recomendacion": "BUY",
-        "target_price": 25.31,
-        "rango_entrada": "$15.91 - $16.23",
-        "rango_salida": "$15.59"
-    }
-]
+[]
