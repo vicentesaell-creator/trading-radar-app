@@ -1,1 +1,11 @@
-[]
+[
+    {
+        "ticker": "CHPT",
+        "precio_actual": 13.06,
+        "vol_rel": 1.2,
+        "recomendacion": "HOLD",
+        "target_price": 9.5,
+        "rango_entrada": "$12.93 - $13.19",
+        "rango_salida": "$12.67"
+    }
+]
