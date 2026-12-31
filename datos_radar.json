@@ -1,11 +1,1 @@
-[
-    {
-        "ticker": "SNAP",
-        "precio_actual": 5.9,
-        "vol_rel": 1.21,
-        "recomendacion": "HOLD",
-        "target_price": 6.88,
-        "rango_entrada": "$5.84 - $5.96",
-        "rango_salida": "$5.72"
-    }
-]
+[]
